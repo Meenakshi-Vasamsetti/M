@@ -1,3 +1,3 @@
 Meenakshi Vasamsetti
-Bsc.cs
+Bsc.cs.c
 GitHub is useful for experiments of Devops and to store my project
