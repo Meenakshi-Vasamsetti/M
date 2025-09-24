@@ -1,3 +1,3 @@
 Vasamsetti Meenakshi
 27
-bsc cs.c
+bsc cs
